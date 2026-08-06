@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functional CMF Service</title>
+    <meta name="description" content="We are product design and manufacturing experts specializing in Color, Material, and Finish (CMF) development. We help companies achieve high-quality and production-ready products with a focus on aesthetics, durability, and manufacturability."
+    <meta name="description" content="We are product design and manufacturing experts specializing in Color, Material, and Finish (CMF) development. We help companies achieve high-quality and production-ready products with a focus on aesthetics, durability, and manufacturability.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Sticky Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#home" class="logo" id="site-logo">
+                Functional<span>.CMF</span>
+            </a>
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+                <li><a href="#philosophy" class="nav-link" id="nav-philosophy">Philosophy</a></li>
+                <li><a href="#initiatives" class="nav-link" id="nav-initiatives">Initiatives</a></li>
+                <li><a href="#development" class="nav-link" id="nav-development">Development</a></li>
+                <li><a href="#process" class="nav-link" id="nav-process">Process & DOE</a></li>
+                <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tagline">Concepting, Developing & Manufacturing</span>
+            <h1 class="hero-title">Crafting the Future of Physical Tech</h1>
+            <p class="hero-desc">
+                We are product design and manufacturing experts specializing in Color, Material, and Finish (CMF) development. We help our clients achieve high-quality and production-ready products with a focus on aesthetics, durability, and manufacturability.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary" id="hero-btn-work">View Featured Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy">
+        <div class="section-header">
+            <span class="section-label">Vision</span>
+            <h2 class="section-title">Design Philosophy</h2>
+        </div>
+        <div class="pillars-grid">
+            <!-- Life Centered Design -->
+            <div class="pillar-card">
+                <span class="pillar-icon"><i class="fa-solid fa-leaf" style="color: var(--accent-anodized-bronze);"></i></span>
+                <h3 class="pillar-title">Life Centered Design</h3>
+                <p class="pillar-desc">
+                    A philosophy that views design not just through the lens of human needs, but considers the long-term impact on all forms of life and future generations. Moving beyond basic sustainability to enrich social, environmental, and emotional systems.
+                </p>
+            </div>
+            
+            <!-- Object -->
+            <div class="pillar-card">
+                <span class="pillar-icon"><i class="fa-solid fa-cube" style="color: var(--accent-anodized-bronze);"></i></span>
+                <h3 class="pillar-title">The Object</h3>
+                <p class="pillar-desc">
+                    Every object is approached not merely as a decorative tool, but as a holistic experience defined by its visual, tactile, and functional qualities. The object becomes memorable and desirable through carefully developed colors, materials, and textures.
+                </p>
+            </div>
+
+            <!-- Experience -->
+            <div class="pillar-card">
+                <span class="pillar-icon"><i class="fa-solid fa-wand-magic-sparkles" style="color: var(--accent-anodized-bronze);"></i></span>
+                <h3 class="pillar-title">The Experience</h3>
+                <p class="pillar-desc">
+                    Products are built around user interactions, spanning the first visual impression, ergonomics, durability, and emotional connection over time. This ensures the product consistently fulfills user expectations and enhances daily life.
+                </p>
+            </div>
+        </div>
+
+        <!-- ID & CMF Collaboration Story Block -->
+        <div class="story-block">
+            <div class="story-img-container">
+                <img src="assets/image13.png" alt="ID and CMF Design Story & Palette Alignment" class="zoomable-img">
+            </div>
+            <div class="story-text">
+                <h3>Crafting a Compelling Story</h3>
+                <p>
+                    Storytelling is the bridge between raw engineering and human emotion. Working closely with the Industrial Design team, a CMF scheme and palette are built to align material choices with overall product goals and business objectives.
+                </p>
+                <p>
+                    Open conversations and shared perspective help CMF and ID teams make sure that color and finish decisions boost the product's visual appeal while also supporting its strategic launch objectives in the market.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Initiatives Section -->
+    <section id="initiatives">
+        <div class="section-header">
+            <span class="section-label">Research & Strategy</span>
+            <h2 class="section-title">Color & Material Initiatives</h2>
+        </div>
+        <div class="story-block" style="grid-template-columns: 1.2fr 1fr; margin-top: 0;">
+            <div class="story-text">
+                <h3>Color & Material Standardization</h3>
+                <p>
+                    Establishing military and aerospace level color systems ensures precision across multiple manufacturing plants. Working with standards like **AMS STD 595A** (U.S. color standard for government and military procurement) allows for strict control of color boundaries under varying light sources.
+                </p>
+                <p>
+                    Our data-driven color match workflows employ spectrophotometer data collection, assessing L*a*b* values to establish acceptable delta-E ranges for production anodization on machined aluminum.
+                </p>
+                <ul class="spec-list">
+                    <li>Spectrophotometer calibration & L*a*b* tolerance mapping</li>
+                    <li>AMS STD 595A color alignment for government procurement</li>
+                    <li>Cosmetic anodization thickness and reflectivity controls</li>
+                </ul>
+            </div>
+            <div class="story-img-container" style="height: 350px;">
+                <img src="assets/image14.jpg" alt="AMS STD 595A Military Color Standards" class="zoomable-img">
+            </div>
+        </div>
+
+        <div class="pillars-grid" style="margin-top: 3rem; margin-bottom: 0;">
+            <!-- Color Match -->
+            <div class="pillar-card" style="padding: 2rem;">
+                <div class="tab-media-wrapper" style="aspect-ratio: 16/9; margin-bottom: 1.5rem;">
+                    <img src="assets/image15.png" alt="Color Evaluation and Spectrophotometer Testing" class="zoomable-img">
+                </div>
+                <h3 class="pillar-title" style="font-size: 1.2rem;">Spectrophotometer Color Match</h3>
+                <p class="pillar-desc" style="font-size: 0.9rem;">
+                    Executing exact color evaluation and digital data collection. Capturing spectral curves to prevent metamerism issues across different light conditions (D65, TL84, A).
+                </p>
+            </div>
+
+            <!-- Anodization QA -->
+            <div class="pillar-card" style="padding: 2rem;">
+                <div class="tab-media-wrapper" style="aspect-ratio: 16/9; margin-bottom: 1.5rem;">
+                    <img src="assets/image16.png" alt="Anodization Quality Assessment on CNC Aluminum" class="zoomable-img">
+                </div>
+                <h3 class="pillar-title" style="font-size: 1.2rem;">Anodization Assessment</h3>
+                <p class="pillar-desc" style="font-size: 0.9rem;">
+                    Testing cosmetic anodization on machined premium aluminum substrates. Balancing chemical bath time, temperature, and dye concentration for a repeatable metallic finish.
+                </p>
+            </div>
+
+            <!-- Material Discovery -->
+            <div class="pillar-card" style="padding: 2rem;">
+                <div class="tab-media-wrapper" style="aspect-ratio: 16/9; margin-bottom: 1.5rem;">
+                    <img src="assets/image19.png" alt="CMF Prototyping and Material Geometry Verification" class="zoomable-img">
+                </div>
+                <h3 class="pillar-title" style="font-size: 1.2rem;">CMF Prototyping</h3>
+                <p class="pillar-desc" style="font-size: 0.9rem;">
+                    Translating concepts into tangible prototypes with actual part geometries. Crucial to verify paint flow, texture density, and prevent handoff issues with factories.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Section (Interactive Tabs) -->
+    <section id="development">
+        <div class="section-header">
+            <span class="section-label">Engineering the Details</span>
+            <h2 class="section-title">CMF Development Journey</h2>
+        </div>
+
+        <div class="tabs-container">
+            <nav class="tab-nav">
+                <button class="tab-btn active" data-tab="tab-3dprint" id="btn-tab-3dprint">Aluminum 3D Print</button>
+                <button class="tab-btn" data-tab="tab-diecast" id="btn-tab-diecast">Aluminum Die-Cast</button>
+                <button class="tab-btn" data-tab="tab-coating" id="btn-tab-coating">Powder Coating</button>
+                <button class="tab-btn" data-tab="tab-matrix" id="btn-tab-matrix">Material Matrix</button>
+            </nav>
+
+            <!-- Tab: 3D Print -->
+            <div class="tab-pane active" id="tab-3dprint">
+                <div class="tab-content-grid">
+                    <div class="tab-text">
+                        <span class="pane-label">Additive Manufacturing</span>
+                        <h3>Structural Aluminum 3D Printing</h3>
+                        <p>
+                            3D printing with aluminum allows for complex organic structures and internal geometries that are impossible to machine or cast. During this initiative, we analyzed structural support layouts, laser sintering heat distributions, and post-processing steps.
+                        </p>
+                        <p>
+                            We verified surface roughness and executed design fit checks of sintered parts to confirm cosmetic validity for high-end technology enclosures.
+                        </p>
+                        <ul class="spec-list">
+                            <li>Laser Powder Bed Fusion (LPBF) processing</li>
+                            <li>Post-sintering surface finishing (bead blast, polish)</li>
+                            <li>Support structure optimization to prevent warping</li>
+                        </ul>
+                    </div>
+                    <div class="tab-gallery">
+                        <div class="tab-media-wrapper">
+                            <img src="assets/image21.png" alt="3D Printed Aluminum with Structural Supports" class="zoomable-img">
+                        </div>
+                        <div class="tab-media-wrapper">
+                            <img src="assets/image22.png" alt="Critical Design Fit and Tolerance Check" class="zoomable-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Die Cast -->
+            <div class="tab-pane" id="tab-diecast">
+                <div class="tab-content-grid">
+                    <div class="tab-text">
+                        <span class="pane-label">Substrate Engineering</span>
+                        <h3>Aluminum Die-Casting</h3>
+                        <p>
+                            For high-volume structural components, aluminum die-casting provides a cost-effective, high-strength solution. However, cosmetic out-of-tool substrates often present defects like swirl marks, flow lines, and porosity.
+                        </p>
+                        <p>
+                            Our work focuses on perfecting the tool gating system and applying specialized surface primers and powder coated finishes to completely mask casting blemishes.
+                        </p>
+                        <ul class="spec-list">
+                            <li>Out-of-tool substrate defect characterization</li>
+                            <li>High-pressure die-cast tool gate optimization</li>
+                            <li>Cosmetic coverage verification via paint thickness</li>
+                        </ul>
+                    </div>
+                    <div class="tab-gallery-single">
+                        <div class="tab-media-wrapper">
+                            <img src="assets/image23.png" alt="Aluminum Die-Cast Out-Of-Tool Substrate Finish" class="zoomable-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Coating -->
+            <div class="tab-pane" id="tab-coating">
+                <div class="tab-content-grid">
+                    <div class="tab-text">
+                        <span class="pane-label">Surface Treatment</span>
+                        <h3>Powder Coating & Masking</h3>
+                        <p>
+                            Powder coating offers excellent resistance to scratching, impact, and chemical wear. Implementing high-yield powder coating requires optimized masking fixtures to protect electrical grounding contacts and fine threading.
+                        </p>
+                        <p>
+                            We designed custom silicone masking plugs and engineered line-hanging racks to prevent uneven spray thickness and drip defects at high line speeds.
+                        </p>
+                        <ul class="spec-list">
+                            <li>Custom high-temperature silicone masking fixtures</li>
+                            <li>Electrostatic powder spray gun angle tuning</li>
+                            <li>Thermal curing cycle oven monitoring</li>
+                        </ul>
+                    </div>
+                    <div class="tab-gallery">
+                        <div class="tab-media-wrapper">
+                            <img src="assets/image24.png" alt="Powder Coating Line Fixtures & Hangers" class="zoomable-img">
+                        </div>
+                        <div class="tab-media-wrapper">
+                            <img src="assets/image25.png" alt="Masking Fixture and Curing Crate Setup" class="zoomable-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Matrix -->
+            <div class="tab-pane" id="tab-matrix">
+                <div class="tab-content-grid">
+                    <div class="tab-text">
+                        <span class="pane-label">Material Selection</span>
+                        <h3>Substrate Material Matrix</h3>
+                        <p>
+                            Creating a systematic substrate and surface treatment matrix forms the core of our technical documentation. We investigate how different grades of aluminum (5000, 6000, 7000 series), magnesium alloys, and polycarbonates interact with anodization, paint, or plating.
+                        </p>
+                        <p>
+                            This matrix allows engineering teams to balance mechanical stiffness, cosmetic appearance, weight, and unit cost.
+                        </p>
+                        <ul class="spec-list">
+                            <li>Cross-material surface roughness testing</li>
+                            <li>Adhesion rating (Cross-hatch tape test ASTM D3359)</li>
+                            <li>Corrosion resistance comparison (Salt spray testing)</li>
+                        </ul>
+                    </div>
+                    <div class="tab-gallery-single">
+                        <div class="tab-media-wrapper">
+                            <img src="assets/image26.jpeg" alt="Comprehensive Substrate Surface Matrix Board" class="zoomable-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CMF DOE & Process Section -->
+    <section id="process">
+        <div class="section-header">
+            <span class="section-label">Validation & QA</span>
+            <h2 class="section-title">CMF Process & Design of Experiments</h2>
+        </div>
+
+        <div class="story-block" style="grid-template-columns: 1fr 1fr; margin-bottom: 4rem; margin-top: 0; padding: 2rem;">
+            <div class="story-img-container" style="height: 380px;">
+                <img src="assets/image41.png" alt="Optic CMF Test Vehicle & Design of Experiments" class="zoomable-img">
+            </div>
+            <div class="story-text">
+                <h3>Optic CMF & Material Experiments</h3>
+                <p>
+                    Advanced devices, such as virtual and mixed reality headsets, require sophisticated optic CMF characterization. We design custom "test vehicles" to analyze visible light transmission, haze, and reflectivity of glass and polymers.
+                </p>
+                <p>
+                    Using **Design of Experiments (DOE)**, we systematically evaluate factors like coating thickness, baking temperature, and pigment concentration. This ensures consistent IR (infrared) emissions and texture paint specs across production lots.
+                </p>
+                <ul class="spec-list">
+                    <li>Visible light transmission & reflectivity spectroscopy</li>
+                    <li>IR emissive texture paint formulation</li>
+                    <li>Systematic DOE factor analysis to isolate defects</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="qa-grid">
+            <div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;"><i class="fa-solid fa-clipboard-check" style="color: var(--accent-anodized-bronze); margin-right: 0.5rem;"></i> Cosmetic Quality Defect Severity Matrix</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Quality Level</th>
+                                <th>Assessment</th>
+                                <th>Defect Severity</th>
+                                <th>Engineering Build Use</th>
+                                <th>Key Remarks & Specs</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Level 1 (OK)</strong></td>
+                                <td><span class="badge badge-pass">Pass</span></td>
+                                <td>No defect</td>
+                                <td>Yes</td>
+                                <td>Meets all ID/CMF cosmetic expectations. Pass through cosmetic spec.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Level 2 (NG)</strong></td>
+                                <td><span class="badge badge-fail">Fail</span></td>
+                                <td>Minor </td>
+                                <td>Waiver upon Approval</td>
+                                <td>Minor scratches or micro-particles inside non-critical viewing areas (Class B/C surfaces).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Level 3 (NG)</strong></td>
+                                <td><span class="badge badge-fail">Fail</span></td>
+                                <td>Moderate</td>
+                                <td>Waiver upon Approval</td>
+                                <td>Visible flow marks, paint runs, or structural anodization discoloration on Class A surfaces.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Level 4 (NG)</strong></td>
+                                <td><span class="badge badge-fail">Fail</span></td>
+                                <td>Critical</td>
+                                <td>No</td>
+                                <td>Peeling coat, bubbling paint, cracked substrate, or out-of-tolerance dimensions. Rejection required.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Documentation Gallery -->
+            <div style="margin-top: 2rem;">
+                <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;"><i class="fa-solid fa-file-pdf" style="color: var(--accent-anodized-bronze); margin-right: 0.5rem;"></i> ID / CMF Cosmetic Quality Specifications</h3>
+                <div class="pillars-grid" style="grid-template-columns: repeat(4, 1fr); gap: 1rem;">
+                    <div class="tab-media-wrapper">
+                        <img src="assets/image44.png" alt="CMF Specification: Anodization Color Boundaries" class="zoomable-img">
+                    </div>
+                    <div class="tab-media-wrapper">
+                        <img src="assets/image45.png" alt="CMF Specification: Textured Paint Defect Limits" class="zoomable-img">
+                    </div>
+                    <div class="tab-media-wrapper">
+                        <img src="assets/image46.png" alt="CMF Specification: Glass Coating Transmission Specs" class="zoomable-img">
+                    </div>
+                    <div class="tab-media-wrapper">
+                        <img src="assets/image47.png" alt="CMF Specification: Surface Defect Classification Zones" class="zoomable-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects / Featured Work Section -->
+    <section id="projects">
+        <div class="section-header">
+            <span class="section-label">Portfolio</span>
+            <h2 class="section-title">Featured Deliverables</h2>
+        </div>
+        
+        <div class="works-grid">
+            <!-- Project 1: Amazon LEO -->
+            <div class="work-card">
+                <div class="work-img-wrapper">
+                    <img src="assets/image51.jpg" alt="Amazon LEO Satellite Terminal CMF Design">
+                    <div class="work-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <span class="work-company">Amazon</span>
+                    <h3 class="work-title">LEO (Satellite Network)</h3>
+                    <p class="work-desc">
+                        Full CMF specification for Amazon LEO satellite ground terminals, focusing on high-durability coatings for extreme weather environments.
+                    </p>
+                    <div class="work-tags">
+                        <span class="work-tag">Outdoor Powder Coat</span>
+                        <span class="work-tag">UV Resistance</span>
+                        <span class="work-tag">Aerospace Specs</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Microsoft IVAS -->
+            <div class="work-card">
+                <div class="work-img-wrapper">
+                    <img src="assets/image52.jpg" alt="Microsoft IVAS Augmented System Rugged CMF">
+                    <div class="work-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <span class="work-company">Microsoft</span>
+                    <h3 class="work-title">IVAS (Mixed Reality)</h3>
+                    <p class="work-desc">
+                        Integrated Visual Augmentation System ruggedized headset CMF, meeting harsh military environmental and infrared stealth signature standards.
+                    </p>
+                    <div class="work-tags">
+                        <span class="work-tag">Ruggedized Polymer</span>
+                        <span class="work-tag">IR Emissive Paint</span>
+                        <span class="work-tag">MIL-Spec & Color</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: HoloLens 2 -->
+            <div class="work-card">
+                <div class="work-img-wrapper">
+                    <img src="assets/image53.jpeg" alt="Microsoft HoloLens 2 CMF & Ergonomic Materials">
+                    <div class="work-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <span class="work-company">Microsoft</span>
+                    <h3 class="work-title">HoloLens 2</h3>
+                    <p class="work-desc">
+                        CMF and ergonomic material integration for Microsoft's flagship mixed reality device. Balancing front-to-back weight distribution via advanced carbon fiber.
+                    </p>
+                    <div class="work-tags">
+                        <span class="work-tag">Carbon Fiber</span>
+                        <span class="work-tag">Alcantara Fabric</span>
+                        <span class="work-tag">Soft-Touch Paint</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Surface Pro 7 / X -->
+            <div class="work-card">
+                <div class="work-img-wrapper">
+                    <img src="assets/image54.jpeg" alt="Microsoft Surface Pro 7 / X Premium Anodized Chassis">
+                    <div class="work-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <span class="work-company">Microsoft</span>
+                    <h3 class="work-title">Surface Pro 7 / X</h3>
+                    <p class="work-desc">
+                        Magnesium chassis surface finish development, leading precision anodization and color boundary setups for Platinum and Matte Black editions.
+                    </p>
+                    <div class="work-tags">
+                        <span class="work-tag">Anodized Magnesium</span>
+                        <span class="work-tag">Matte Black Coat</span>
+                        <span class="work-tag">Color Boundary</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: HoloLens 1 -->
+            <div class="work-card">
+                <div class="work-img-wrapper">
+                    <img src="assets/image4.png" alt="Microsoft HoloLens 1 Original CMF & Light Guides">
+                    <div class="work-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <span class="work-company">Microsoft</span>
+                    <h3 class="work-title">HoloLens (Gen 1)</h3>
+                    <p class="work-desc">
+                        Developed the original glass coating reflectivity index and frame polymer cosmetic specifications for the world's first untethered holographic headset.
+                    </p>
+                    <div class="work-tags">
+                        <span class="work-tag">Optical Coatings</span>
+                        <span class="work-tag">High-Gloss Finish</span>
+                        <span class="work-tag">Glass Optics</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6: Microsoft Band -->
+            <div class="work-card">
+                <div class="work-img-wrapper">
+                    <img src="assets/image8.png" alt="Microsoft Band Wearable Elastomer Materials">
+                    <div class="work-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <span class="work-company">Microsoft</span>
+                    <h3 class="work-title">Microsoft Band</h3>
+                    <p class="work-desc">
+                        Tested and qualified hypoallergenic thermal plastic elastomers (TPE) and moisture-resistant battery strap coatings for fitness wearables.
+                    </p>
+                    <div class="work-tags">
+                        <span class="work-tag">Biocompatible TPE</span>
+                        <span class="work-tag">Sweat Resistance</span>
+                        <span class="work-tag">Overmolding</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 7: Xbox Consoles & Controllers -->
+            <div class="work-card">
+                <div class="work-img-wrapper">
+                    <img src="assets/image9.png" alt="Microsoft Xbox Controller Textures & Plastics">
+                    <div class="work-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <span class="work-company">Microsoft</span>
+                    <h3 class="work-title">Xbox Hardware</h3>
+                    <p class="work-desc">
+                        Formulated laser-etched grip textures on injection molded ABS plastics for Xbox wireless controllers, ensuring long-term wear resistance.
+                    </p>
+                    <div class="work-tags">
+                        <span class="work-tag">Laser Texturing</span>
+                        <span class="work-tag">ABS Color Match</span>
+                        <span class="work-tag">Abrasion Test</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 8: Windows Mobile -->
+            <div class="work-card">
+                <div class="work-img-wrapper">
+                    <img src="assets/image3.png" alt="Microsoft Lumia and Windows Mobile Shell Finishes">
+                    <div class="work-overlay">
+                        <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </div>
+                </div>
+                <div class="work-info">
+                    <span class="work-company">Microsoft</span>
+                    <h3 class="work-title">Windows Mobile</h3>
+                    <p class="work-desc">
+                        Coordinated dual-shot polycarbonate molding and matte-finish UV coatings for Windows Phone Lumia series back covers.
+                    </p>
+                    <div class="work-tags">
+                        <span class="work-tag">Dual-Shot Injection</span>
+                        <span class="work-tag">UV Matte Finish</span>
+                        <span class="work-tag">Polycarbonate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal Container -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close Preview">&times;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" class="lightbox-img">
+            <div class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">functional<span>.CMF</span></a>
+                <p class="footer-desc">
+                    Designing at the intersection of sensory aesthetics and industrial manufacturing. Standardizing color, qualifying materials, and establishing quality control specifications for top-tier hardware products.
+                </p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-link-group">
+                    <h4>Navigation</h4>
+                    <ul class="footer-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#philosophy">Philosophy</a></li>
+                        <li><a href="#initiatives">Initiatives</a></li>
+                    </ul>
+                </div>
+                <div class="footer-link-group">
+                    <h4>Processes</h4>
+                    <ul class="footer-list">
+                        <li><a href="#development">CMF Development</a></li>
+                        <li><a href="#process">Process & DOE</a></li>
+                        <li><a href="#projects">Deliverables</a></li>
+                    </ul>
+                </div>
+                <div class="footer-link-group">
+                    <h4>Contact & Profiles</h4>
+                    <ul class="footer-list">
+                        <li><a href="mailto:zotacoona@gmail.com"><i class="fa-solid fa-envelope"></i> Send Email</a></li>
+                        <li><a href="https://www.linkedin.com/company/functional-cmf" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+                        <li><a href="https://zotacoona.github.io/Portfolio" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shinara LLC. All Rights Reserved.</p>
+            <p>Designed with Antigravity</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
